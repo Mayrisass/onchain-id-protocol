@@ -9,12 +9,12 @@
     "deploy:mainnet": "hardhat run scripts/deploy-mainnet.ts --network mainnet"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox-viem": "^3.0.0",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
     "@nomiclabs/hardhat-ethers": "^2.2.3",
     "@types/node": "^20.0.0",
     "dotenv": "^16.6.1",
-    "ethers": "^5.8.0",
-    "hardhat": "^2.22.0",
+    "ethers": "^6.18.0",
+    "hardhat": "^3.25.0",
     "typescript": "^5.0.0"
   },
   "dependencies": {
